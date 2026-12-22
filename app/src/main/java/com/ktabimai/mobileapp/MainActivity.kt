@@ -67,12 +67,13 @@ fun Kitabim() {
     val colors = if (dark) darkColorScheme(primary = Color(0xFF5DBCF0), surface = Color(0xFF10192C))
         else lightColorScheme(primary = Color(0xFF0369A1), surface = Color(0xFFFCFDFE))
     val view = LocalView.current
+    val lightBars = !dark && !splash
     SideEffect {
         val window = (view.context as? ComponentActivity)?.window
         if (window != null) {
             val bars = androidx.core.view.WindowCompat.getInsetsController(window, view)
-            bars.isAppearanceLightStatusBars = !dark && !splash
-            bars.isAppearanceLightNavigationBars = !dark && !splash
+            bars.isAppearanceLightStatusBars = lightBars
+            bars.isAppearanceLightNavigationBars = lightBars
         }
     }
     MaterialTheme(colorScheme = colors) {

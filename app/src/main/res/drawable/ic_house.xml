@@ -1,0 +1,7 @@
+<!-- Lucide. See assets/Lucide-LICENSE.txt -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#000000" android:strokeWidth="2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M15 21 L15 13 C15 12.44772 14.55228 12 14 12 L10 12 C9.447715 12 9 12.44772 9 13 L9 21 M3 10 C2.999859 9.411126 3.259242 8.852118 3.709 8.472 L10.709 2.472 C11.45439 1.842027 12.54561 1.842027 13.291 2.472 L20.291 8.472 C20.74076 8.852118 21.00014 9.411126 21 10 L21 19 C21 20.10457 20.10457 21 19 21 L5 21 C3.895431 21 3 20.10457 3 19 L3 10 Z" />
+</vector>

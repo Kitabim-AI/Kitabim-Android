@@ -33,3 +33,15 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Local credentials and release signing
+secrets.properties
+keystore.properties
+.env*
+*.p12
+*.pem
+*.key
+*.p8
+*.jks
+**/service-account*.json
+.DS_Store
